@@ -174,5 +174,5 @@
 ![Frame 48096411](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ca196dc8-8da1-49b6-b1f9-c48d16c79461)
 - mypage_setting
 
-![Frame 482015](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/306c2325-7648-4c92-abf8-5e228482f44c)
+![camera 2](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/e20a93f0-1308-48a0-8797-0463665049d8)
 - mypage_profile_photo
