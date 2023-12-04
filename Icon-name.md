@@ -26,6 +26,9 @@
 ![Group 48096333 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/56bbf145-2dd7-4283-85f7-620ddc4b7227)
 - all_gray_logo
 
+![Frame 48096399](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/cd111256-04ab-44ec-9544-d833363a82db)
+- all_plus
+
 ---
 
 ## vegan_type
@@ -68,6 +71,7 @@
 ![Frame 14298](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/80270497-43c4-4a31-b4ae-47002b930997)
 - all_back
 
+---
 
 ## photo
 ![Group 48096366](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ad7b08ce-0a18-400e-8cef-95801bd93053)
@@ -83,7 +87,9 @@
 ## profile
 ![Group 48096355](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/03886cda-75dc-4fb0-af23-291b048941a8)
 - all_profile_basic
+
 ---
+
 ## Bottom
 ![ico-calendar](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/36503f75-fc3e-4b43-ae2d-1c6488500739)
 - bottom_lifecheck
@@ -99,8 +105,6 @@
 
 ![ico-user](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/1a77f379-c5ef-493f-9613-479bf5e1cb6f)
 - bottom_mypage
-
-
 
 ---
 
@@ -179,9 +183,6 @@
 
 ![Frame 48096387](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/357eab0e-66ac-4dc3-aa82-c8085349c5a6)
 - lifecheck_menu
-
-![Frame 48096399](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/cd111256-04ab-44ec-9544-d833363a82db)
-- lifecheck_plus
 
 ![Frame 48096400](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/71e64304-0791-467d-bcf8-6aff9ca790f2)
 - lifecheck_minus
