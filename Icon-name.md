@@ -65,9 +65,9 @@
 ![Frame 48096379](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/995ce9ad-76b4-4001-ad46-4aaa92c9ed38)
 - all_search
 
-## camera
+## photo
 ![Group 48096366](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ad7b08ce-0a18-400e-8cef-95801bd93053)
-- community_camera_delete
+- community_photo_delete
 
 ## heart
 ![Vector-3](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/15f1f49a-666b-4a9b-a091-789e57120e70)
