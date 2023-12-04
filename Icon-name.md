@@ -1,4 +1,4 @@
-### Common
+# Common
 ![Group 48096486](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/44e61455-320d-4092-aa54-06fd20050131)
 - all_left_bottom
 
@@ -62,7 +62,7 @@
 
 ---
 
-### Login
+# Login
 ![Group 48096483](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/473a7b99-54e9-4d7e-9a98-2f7d8fdbc94c)
 - login_left_top
 
@@ -77,7 +77,7 @@
 
 ---
 
-### Signup
+# Signup
 ![Group 48096357](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/80e5da02-a3ec-4d4b-81ae-d2f8f4bdfef1)
 - signup_indicator_first
 
@@ -86,7 +86,7 @@
 
 ---
 
-### Alarm & Notice
+# Alarm & Notice
 ![Group 48096490](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/28d33707-e704-4c85-b8a5-45eec2a24ad5)
 - alarm_message
 
@@ -104,7 +104,7 @@
 ![Group 48096493](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/a4766e73-d65a-424c-8750-4b3c178adeb4)
 
 ---
-### 
+#
 
 
 
