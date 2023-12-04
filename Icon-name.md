@@ -69,3 +69,31 @@
 ![Group 48096357_two](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/d673975b-0e93-442f-9bfc-83fea7fa8233)
 - signtp_indicator_second
 
+### Alarm
+![Group 48096490](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/28d33707-e704-4c85-b8a5-45eec2a24ad5)
+- alarm_message
+
+![Group 48096491](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/db62d15e-9965-41b6-a873-23db32657b8c)
+- alarm_update_recipe
+
+![Group 48096490](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/4153e30f-40a7-47be-bdd4-0b0d8032a2ae)
+- alarm_comments
+
+![Group 48096497](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/056d87a2-9047-4134-8dfb-29f2bd55ea5b)
+- alram_basic_
+
+![Group 48096492](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/eb598673-a52d-47d6-b86e-7fb942041ae5)
+
+![Group 48096493](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/a4766e73-d65a-424c-8750-4b3c178adeb4)
+
+
+
+
+
+
+
+
+
+
+
+
