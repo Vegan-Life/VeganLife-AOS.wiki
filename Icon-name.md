@@ -180,6 +180,12 @@
 ![Frame 48096387](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/357eab0e-66ac-4dc3-aa82-c8085349c5a6)
 - lifecheck_menu
 
+![Frame 48096399](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/cd111256-04ab-44ec-9544-d833363a82db)
+- lifecheck_plus
+
+![Frame 48096400](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/71e64304-0791-467d-bcf8-6aff9ca790f2)
+- lifecheck_minus
+
 
 ---
 # Mypage
