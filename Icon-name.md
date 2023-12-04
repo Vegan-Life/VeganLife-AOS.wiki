@@ -132,12 +132,13 @@
 - alarm_comments
 
 ![Group 48096497](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/056d87a2-9047-4134-8dfb-29f2bd55ea5b)
-- alram_basic_
+- alarm_basic
 
 ![Group 48096492](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/eb598673-a52d-47d6-b86e-7fb942041ae5)
+- alarm_warning
 
 ![Group 48096493](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/a4766e73-d65a-424c-8750-4b3c178adeb4)
-
+- alarm_dangers
 ---
 # Community
 ![Group 48096361](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/d8543acf-e199-4933-b4c7-51a3cfe2820f)
