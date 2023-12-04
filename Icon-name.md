@@ -67,7 +67,7 @@
 
 ## photo
 ![Group 48096366](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ad7b08ce-0a18-400e-8cef-95801bd93053)
-- community_photo_delete
+- all_photo_delete
 
 ## heart
 ![Vector-3](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/15f1f49a-666b-4a9b-a091-789e57120e70)
@@ -76,6 +76,9 @@
 ![Vector](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/7b697780-9f7a-49f1-9c09-ee829930caa8)
 - all_like_full
 
+## profile
+![Group 48096355](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/03886cda-75dc-4fb0-af23-291b048941a8)
+- all_profile_basic
 ---
 ## Bottom
 ![ico-calendar](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/36503f75-fc3e-4b43-ae2d-1c6488500739)
