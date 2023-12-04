@@ -1,46 +1,51 @@
 ### Common
 ![Group 48096486](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/44e61455-320d-4092-aa54-06fd20050131)
-- left_bottom
+- all_left_bottom
 
 ![Group 48096485](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/4e82c23a-9b88-4d4e-b8a2-e45c7824fd84)
-- right_top
+- all_right_top
 
 ![Group 48096333](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/b50d61a4-7a58-4a7c-b70d-8a86d70bc00a)
-- logo_big
+- all_logo_big
 
 ![Group 48096334 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/76039cd0-5934-40ed-84e2-f01499db3042)
-- logo_small
+- all_logo_small
 
 ![Group 48096333-1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/efb97569-66d8-446f-b3a6-3271c4322fdf)
-- logo_dark_big
+- all_logo_dark_big
 
 ![Vegan](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3b997907-7ae0-4626-b2ec-747562f803e2)
-- txt_vegan
+- all_txt_vegan
 
 ![LIFE](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/373fcf92-1ee2-4154-885c-7fd11d84af77)
-- txt_life
+- all_txt_life
 
 ![Frame 48096401](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/02d22183-843d-4d4d-a293-718dd9716cb9)
-- vegan_type_vegan
+- all_vegan_type_vegan
 
 ![Frame 48096402](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/29d9db46-6b7a-476c-bc19-1173ef30a2ba)
-- vegan_type_lacto
+- all_vegan_type_lacto
 
 ![Frame 48096403](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/aa803e91-3723-4243-b44f-014a0a2bd456)
-- vegan_type_ovo
+- all_vegan_type_ovo
 
 ![Frame 48096404](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/febe9fdb-8e45-443d-915d-bb573b7e5a19)
-- vegan_type_lacto_ovo
+- all_vegan_type_lacto_ovo
 
 ![Frame 48096405](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3be4ed70-a018-4c22-9508-685d333cc1cf)
-- vegan_type_pesco
+- all_vegan_type_pesco
 
 ![Group 48096356 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3c47dd35-83ef-4445-a581-b4c2cb216dc2)
-- spoon_fork_small
+- all_spoon_fork_small
 
 ![Group 48096279](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3a9febfd-2755-45d0-b160-bf889632f3dd)
-- carbohydrate
+- all_carbohydrate
 
+![Ellipse 22](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/1989e54d-d130-4583-a793-1484143d3779)
+- all_protein
+
+![Group 48096280](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/8c6baa23-8cda-47d7-b4a2-52f4382c4b82)
+- all_fat
 
 
 
