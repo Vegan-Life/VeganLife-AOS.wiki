@@ -26,8 +26,6 @@
 ![Group 48096333 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/56bbf145-2dd7-4283-85f7-620ddc4b7227)
 - all_gray_logo
 
----
-
 ## vegan_type
 ![Frame 48096401](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/02d22183-843d-4d4d-a293-718dd9716cb9)
 - all_vegan_type_vegan
@@ -44,8 +42,6 @@
 ![Frame 48096405](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3be4ed70-a018-4c22-9508-685d333cc1cf)
 - all_vegan_type_pesco
 
----
-
 ## 탄단지
 ![Group 48096279](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3a9febfd-2755-45d0-b160-bf889632f3dd)
 - all_carbohydrate
@@ -56,7 +52,6 @@
 ![Group 48096280](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/8c6baa23-8cda-47d7-b4a2-52f4382c4b82)
 - all_fat
 
----
 
 ## toolbar
 ![Frame 481988](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/34593193-9cf8-4680-b0ff-d32ea7c9f1a5)
