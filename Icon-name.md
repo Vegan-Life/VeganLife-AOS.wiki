@@ -170,9 +170,29 @@
 - community_send_message
 
 ---
+# Lifecheck
+![Frame 48096385](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/02ca4a3f-1e9c-4f20-995f-f093dfec7c43)
+- lifecheck_left
+
+![Frame 48096386](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ea009d70-ffed-44d9-b919-78dc008090f0)
+- lifecheck_right
+
+![Frame 48096387](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/357eab0e-66ac-4dc3-aa82-c8085349c5a6)
+- lifecheck_menu
+
+
+---
 # Mypage
 ![Frame 48096411](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ca196dc8-8da1-49b6-b1f9-c48d16c79461)
 - mypage_setting
 
 ![camera 2](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/e20a93f0-1308-48a0-8797-0463665049d8)
 - mypage_profile_photo
+
+---
+# Recipe
+![Frame 482021](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/689e182c-c41c-4f49-b057-d4536f302f86)
+- recipe_down
+
+![Frame 482021-1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/644fd853-497c-47ce-817f-2c1131f0f882)
+- recipe_up
