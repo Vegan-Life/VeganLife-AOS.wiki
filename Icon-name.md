@@ -26,6 +26,8 @@
 ![Group 48096333 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/56bbf145-2dd7-4283-85f7-620ddc4b7227)
 - all_gray_logo
 
+---
+
 ## vegan_type
 ![Frame 48096401](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/02d22183-843d-4d4d-a293-718dd9716cb9)
 - all_vegan_type_vegan
@@ -42,6 +44,8 @@
 ![Frame 48096405](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3be4ed70-a018-4c22-9508-685d333cc1cf)
 - all_vegan_type_pesco
 
+---
+
 ## 탄단지
 ![Group 48096279](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3a9febfd-2755-45d0-b160-bf889632f3dd)
 - all_carbohydrate
@@ -52,6 +56,7 @@
 ![Group 48096280](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/8c6baa23-8cda-47d7-b4a2-52f4382c4b82)
 - all_fat
 
+---
 
 ## toolbar
 ![Frame 481988](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/34593193-9cf8-4680-b0ff-d32ea7c9f1a5)
@@ -59,6 +64,36 @@
 
 ![Frame 48096379](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/995ce9ad-76b4-4001-ad46-4aaa92c9ed38)
 - all_search
+
+## camera
+![Group 48096366](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ad7b08ce-0a18-400e-8cef-95801bd93053)
+- community_camera_delete
+
+## heart
+![Vector-3](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/15f1f49a-666b-4a9b-a091-789e57120e70)
+- all_like_empty
+
+![Vector](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/7b697780-9f7a-49f1-9c09-ee829930caa8)
+- all_like_full
+
+---
+## Bottom
+![ico-calendar](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/36503f75-fc3e-4b43-ae2d-1c6488500739)
+- bottom_lifecheck
+
+![ico-recipe](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/327cbd01-e63a-4c53-b88f-fc309089b917)
+- bottom_recipe
+
+![ico-home](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/22aee7dc-f9a8-479e-b92c-9a80cbb9ffbe)
+- bottom_home
+
+![ico-plus](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/245631fa-4676-45bf-840e-60b4e4ad7fcb)
+- bottom_community
+
+![ico-user](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/1a77f379-c5ef-493f-9613-479bf5e1cb6f)
+- bottom_mypage
+
+
 
 ---
 
@@ -104,14 +139,32 @@
 ![Group 48096493](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/a4766e73-d65a-424c-8750-4b3c178adeb4)
 
 ---
-#
+# Community
+![Group 48096361](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/d8543acf-e199-4933-b4c7-51a3cfe2820f)
+- community_up
 
+![Group 48096466](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ec895d2f-5e63-488c-b9d8-496127e1c172)
+- community_search_delete
 
+![Group 48096499](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/500aec21-ab01-40e2-a80f-8743ada6460c)
+- community_time
 
+![Frame 482015](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/c82d4a9c-fbd7-4f2a-b001-a731fe202fe0)
+- community_camera
 
+![Vector-2](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/62d06897-5414-4e19-9ac6-774e9b8215f7)
+- community_comments_empty
 
+![Vector-1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/5574800e-e129-4831-b60d-4e50262b1ba0)
+- community_comments_full
 
+![Subtract](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/7ede4411-eabf-4948-98fd-4e1176f86175)
+- community_send_message
 
+---
+# Mypage
+![Frame 48096411](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ca196dc8-8da1-49b6-b1f9-c48d16c79461)
+- mypage_setting
 
-
-
+![Frame 482015](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/306c2325-7648-4c92-abf8-5e228482f44c)
+- mypage_profile_photo
