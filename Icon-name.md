@@ -65,6 +65,10 @@
 ![Frame 48096379](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/995ce9ad-76b4-4001-ad46-4aaa92c9ed38)
 - all_search
 
+![Frame 14298](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/80270497-43c4-4a31-b4ae-47002b930997)
+- all_back
+
+
 ## photo
 ![Group 48096366](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/ad7b08ce-0a18-400e-8cef-95801bd93053)
 - all_photo_delete
