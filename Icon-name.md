@@ -186,6 +186,14 @@
 ![Frame 48096400](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/71e64304-0791-467d-bcf8-6aff9ca790f2)
 - lifecheck_minus
 
+![Vector 181](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/f5afa802-e40c-429a-894a-29aaefa99d38)
+- lifecheck_close
+
+![Ellipse 112](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/51214ae4-06ad-4c9a-a542-8ce58a5b51c8)
+- lifecheck_unselected
+
+![Ellipse 112 (1)](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/fbf3338b-3dc1-4c3e-9634-034522e08055)
+- lifecheck_selected
 
 ---
 # Mypage
