@@ -136,9 +136,6 @@
 ![Group 48096491](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/db62d15e-9965-41b6-a873-23db32657b8c)
 - alarm_update_recipe
 
-![Group 48096490](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/4153e30f-40a7-47be-bdd4-0b0d8032a2ae)
-- alarm_comments
-
 ![Group 48096497](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/056d87a2-9047-4134-8dfb-29f2bd55ea5b)
 - alarm_basic
 
