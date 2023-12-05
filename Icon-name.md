@@ -11,9 +11,6 @@
 ![Group 48096334 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/76039cd0-5934-40ed-84e2-f01499db3042)
 - all_logo_small
 
-![Group 48096333-1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/efb97569-66d8-446f-b3a6-3271c4322fdf)
-- all_logo_dark_big
-
 ![Vegan](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3b997907-7ae0-4626-b2ec-747562f803e2)
 - all_txt_vegan
 
@@ -24,7 +21,7 @@
 - all_spoon_fork_small
 
 ![Group 48096333 1](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/56bbf145-2dd7-4283-85f7-620ddc4b7227)
-- all_gray_logo
+- all_logo_gray
 
 ![Frame 48096399](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/cd111256-04ab-44ec-9544-d833363a82db)
 - all_plus
@@ -172,6 +169,12 @@
 
 ![Subtract](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/7ede4411-eabf-4948-98fd-4e1176f86175)
 - community_send_message
+
+![community_left_bottom](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/13331680-f21a-4be4-b6ff-852409384e2c)
+- community_left_bottom
+
+![community_right_bottom](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/283bbfa2-5cc2-459e-b3b4-1ff34488086f)
+- community_right_bottom
 
 ---
 # Lifecheck
