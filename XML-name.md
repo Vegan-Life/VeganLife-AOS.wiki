@@ -49,4 +49,3 @@
 
 - Toolbar
   - AlarmFragment
-  - SearchFragment
