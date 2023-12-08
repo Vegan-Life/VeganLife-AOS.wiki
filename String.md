@@ -1,6 +1,3 @@
-<resources>
-    <string name="app_name">VeganLife</string>
----
 # All
     <string name="all_rest">오늘의 잔여 칼로리는  입니다</string>
     <string name="all_carbohydrate">탄수화물</string>
