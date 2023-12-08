@@ -14,7 +14,7 @@ ex) Feat: 구글 로그인 기능 구현 #1
 
 Type | Explanation
 -- | --
-Feat: | 새로운 기능 추가
+Feat: | 새로운 기능 추가, 새로운 kt 파일 추가
 Fix: | 버그 수정
 Refactor: | 리팩토링
 Design: | 사용자 UI 디자인
