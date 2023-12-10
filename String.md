@@ -28,6 +28,9 @@
     <string name="all_total_capacity_hint">총 내용량을 입력해주세요</string>
 
     <string name="all_button_feed_upload">업로드</string>
+    <string name="all_sex">성별</string>
+    <string name="all_female">여성</string>
+    <string name="all_male">남성</string>
 
 ---
 # Signup
@@ -52,6 +55,7 @@
     <string name="signup_weight_hint">몸무게를 입력해주세요</string>
     <string name="signup_age">나이 (만)</string>
     <string name="signup_age_hint">나이를 입력해주세요</string>
+    <string name="signup_sex_hint">성별을 선택해주세요.</string>
 
     <string name="signup_next">다음</string>
     <string name="signup_complete">완료</string>
