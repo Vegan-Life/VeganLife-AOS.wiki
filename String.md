@@ -1,5 +1,6 @@
 # All
-<string name="all_rest">오늘의 잔여 칼로리는  입니다</string>
+
+    <string name="all_rest">오늘의 잔여 칼로리는  입니다</string>
     <string name="all_carbohydrate">탄수화물</string>
     <string name="all_protein">단백질</string>
     <string name="all_fat">지방</string>
