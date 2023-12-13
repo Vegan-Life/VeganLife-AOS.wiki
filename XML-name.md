@@ -47,5 +47,5 @@
   - RecipeDetailFragment
   - RecipeWriteFragment
 
-- Toolbar
+- Alarm
   - AlarmFragment
