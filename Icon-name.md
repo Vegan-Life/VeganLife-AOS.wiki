@@ -44,22 +44,6 @@
 ![Frame 48096405](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/3be4ed70-a018-4c22-9508-685d333cc1cf)
 - all_vegan_type_pesco
 
-![all_vegan_type_vegan_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/b7ef3b44-41c3-4247-9f64-f283bd086943)
-- all_vegan_type_vegan_gray
-
-![all_vegan_type_lacto_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/50e89114-0b34-45cb-ac75-391969edae03)
-- all_vegan_type_lacto_gray
-
-![all_vegan_type_ovo_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/381586c7-4e15-4668-a0c2-b145d10ddd73)
-- all_vegan_type_ovo_gray
-
-![all_vegan_type_lacto_ovo_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/8a3409ef-6954-4804-bd58-fd02bfea19d1)
-- all_vegan_type_lacto_ovo_gray
-
-![all_vegan_type_pesco](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/dccef63d-6fa1-457a-9dc3-7aebd7385684)
-- all_vegan_type_pesco
-
-
 ---
 
 ## 탄단지
@@ -219,6 +203,21 @@
 
 ![camera 2](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/e20a93f0-1308-48a0-8797-0463665049d8)
 - mypage_profile_photo
+
+![all_vegan_type_vegan_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/b7ef3b44-41c3-4247-9f64-f283bd086943)
+- mypage_vegan_type_vegan_gray
+
+![all_vegan_type_lacto_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/50e89114-0b34-45cb-ac75-391969edae03)
+- mypage_vegan_type_lacto_gray
+
+![all_vegan_type_ovo_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/381586c7-4e15-4668-a0c2-b145d10ddd73)
+- mypage_vegan_type_ovo_gray
+
+![all_vegan_type_lacto_ovo_gray](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/8a3409ef-6954-4804-bd58-fd02bfea19d1)
+- mypage_vegan_type_lacto_ovo_gray
+
+![all_vegan_type_pesco](https://github.com/Vegan-Life/VeganLife-AOS/assets/74901089/dccef63d-6fa1-457a-9dc3-7aebd7385684)
+- mypage_vegan_type_pesco_gray
 
 ---
 # Recipe
